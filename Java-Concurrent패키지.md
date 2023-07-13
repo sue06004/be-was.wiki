@@ -22,6 +22,7 @@ lock을 실행한 쓰레드가 비활성화 된다.
 - unLock() : Lock인스터스의 잠금을 해제한다.
 
 ## Executors
+ExecutorService는 Thread를 생성하고 처리하고 제거하는 등 병렬 프로그래밍을 위한 인터페이스이다. ThreadPool을 구현하고 관리하는 역할을 한다. submit()을 사용하면 작업을 ExecutorService가 만든 쓰레드풀에서 처리힌다. shutdown()은 쓰레드 풀을 종료한다.
 #### `ExecutorService = Executors.newFixedThreadPool(int nThreads)`
 
 최대 지정한 개수 만큼의 쓰레드를 가질 수 있는 쓰레드 풀을 생성한다. 실제 생성되는 객체는 ThreadPoolExecutor객체이다. 항상 일정한 스레드 개수를 유지한다. 다만 비정상적으로 쓰레드가 종료되는 경우 스레드를 추가로 생성하며, 지정한 개수보다 1개가 더 생길 수도 있다.
