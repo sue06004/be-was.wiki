@@ -44,3 +44,7 @@ Web Serve만을 이용한다면 동적 컨텐츠의 결과값을 미리 다 만�
 
 ## Web Service Architecture
 ![image](https://github.com/sue06004/be-was/assets/64758888/0da4c14c-855b-4d44-b9d2-5c11f53a7d0c)
+
+
+## Reference
+https://gmlwjd9405.github.io/2018/10/27/webserver-vs-was.html
