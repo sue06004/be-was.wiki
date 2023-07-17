@@ -21,7 +21,8 @@
 
 #### Step2: 요청이 들어오면 수락
     Socket socket = serverSocket.accept();
-
+요청이 안들어와있으며 block상태로 대기한다.
+요청이 들어오면 포트가 다른, 클라이언트와 연결된 일반 소켓 객체를 한개 만든다.
 #### Step3: 클라이언트에서 보낸 데이터 읽기
     InputStream input = socket.getInputStream();
 ##### InputStream 처리
